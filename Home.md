@@ -1,4 +1,3 @@
-# Graph-Game
 #### Author: Meir Nizri
 Welcome to the Graph-Game wiki!
 
