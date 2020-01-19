@@ -1,2 +1,2 @@
 As mentiond, the game can be saved as a KML file that can be run on Google Earth. There you can see the paths the robots have taken during the game. The location of the path in Google Earth is according to the location of the fruits and the graph, which are in the area of Ariel city.
-<br> 24 KML files are attached to the repositoryת File for every possible scenario in the game. You can enter these files into Google Earth and see the robot's path.
+<br> 24 KML files are attached to the repository File for every possible scenario in the game. You can enter these files into Google Earth and see the robot's path.
