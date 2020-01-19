@@ -6,3 +6,6 @@ This repository represents a graphical interface of a game. In this game there i
 Each fruit has a location and value. After the fruit is collected and the number of points is obtained, the fruit appears elsewhere on the graph. There are two types of fruit:
 <br> Banana - must be collected at the crossing on the edge from the high node to the low node.
 <br> Apple - must be collected at the crossing on the edge from the low node to the high node.
+
+
+This project is my fourth assignment in Object Oriented Course at Ariel University. The course is led by Professor Boaz Ben-Moshe.
