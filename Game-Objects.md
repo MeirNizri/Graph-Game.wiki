@@ -1,0 +1,5 @@
+To simplify the game we used another two classes representing the following objects:
+
+<br> **Fruit** - represents fruit on the overall game in this project. The purpose of this class is to represent all information in the fruit, so that the robots can gather as much fruits as possible in the fastest and most efficient way. The information every object contain is: type (apple or banana), location, the edge the fruit is currently on, the source node of the edge, the destination node of the edge, and the value of the fruit.
+
+<br> **Robot** - represents robot on the overall game in this project. The purpose of this class is to represent all information in the robot, so that the robots can gather as much fruits as possible in the fastest and most efficient way. The information every object contain is: ID of the robot, speed, location, the source to his current edge he is on, the destination node he goes to, the path to the next fruit, and the current value of fruit he collected.
