@@ -1,4 +1,3 @@
-# **GUI**
 When the GUI activated, a white window will be displayed. There the user can choose how hr want to play the game by clicking the menu bar on "Game Start". The two options are::
 <br> **Manual** - where first the user places the fruits on the graph, and After that the game begins. During the game the user chooses each robot where to go, by clicking on a node that is neighbor to the current node the robot is on.
 <br> **Automatic** - where the user only runs the game and the robots collect the fruit relatively optimally, according to the algorithm in the GameManager class.
