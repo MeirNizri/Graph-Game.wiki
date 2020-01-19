@@ -1,4 +1,3 @@
-# **Game Manager**
 The class GameManager represents a game management system. It enables automatic (efficient) management of the robots. The constructor receives a 0-23 scenario from the server, places the robots optimally, and automatically moves the robots along the graph to collect as much fruit as possible.
 
 The principle by which the game manager's algorithm works, is that every time a fruit location changes, each robot calculates for itself what fruit is most profitable for it at that moment, and builds the shortest path to it. The most profitable fruit is defined as the fruit to which the time is shortest relative to its value, concidering the robot's speed. This fruit will be the fruit on which the following calculation: **(fruitValue / (timeToFruit/robotSpeed))** is the largest.
