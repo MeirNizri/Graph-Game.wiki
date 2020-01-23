@@ -7,7 +7,3 @@ In the GUI, while the game is running you can see at any time: the number of the
 The menu in the graphical interface lets you choose two more options to save the game:
 <br> **save to KML** - save the last game played as KML file. you need to play first a game to operate this option. the file to save to must be with '.kml' suffix.
 <br> **save as image** - save the current draw as .jpg or .png file.
-
-To run the GUI, you must build a MyGamehGUI object with empty constructor.
-
-![GUI](GUI.png)
